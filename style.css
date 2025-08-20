@@ -1,0 +1,17 @@
+body {
+ margin: 0;
+ overflow: hidden; /* Prevent scrollbars */
+ background-color: #222;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ height: 100vh;
+}
+
+.game-container {
+ border: 2px solid #fff;
+}
+
+#gameCanvas {
+ background-color: #000;
+}
